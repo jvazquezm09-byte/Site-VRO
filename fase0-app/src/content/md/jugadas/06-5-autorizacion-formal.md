@@ -56,8 +56,8 @@ cuando: Se ejecuta al cierre de la Fase 0 (Autorización). Se detona una vez con
 
 #### Firma del Project Charter
 
-- Formalizan su compromiso mediante firma digital / física del Charter, aceptando las metas de entrega y los beneficios comprometidos.
-- El Líder Funcional sube a Monday el Charter firmado, el VoBo de dirección general y el caso de negocio dentro de "Documentos de la autorización" y los envía.
+- Formalizan su compromiso mediante firma digital / física del Formato de Charter, aceptando las metas de entrega y los beneficios comprometidos.
+- El Líder Funcional sube a Monday el Formato de Charter firmado, el VoBo de dirección general y el caso de negocio dentro de "Documentos de la autorización" y los envía.
 
 **RACI:** R: LF, SP · A: BRM, DP, LF, SP · C: PgM · I: SE
 
