@@ -21,7 +21,7 @@
 ## Material de apoyo
 
 - [Proceso Fase 0](https://miro.com/app/board/uXjVHRupv8A=/?share_link_id=919180840754)
-- [7. Manual de construcción de OKR's · RDV](https://docs.google.com/document/d/1kJJW3zxiWtThizoTa-JXg9N3DKnPM15Eo6xpfHeYqLo/edit?usp=drive_link)
+- [Manual de construcción de OKR's · RDV](https://docs.google.com/document/d/1kJJW3zxiWtThizoTa-JXg9N3DKnPM15Eo6xpfHeYqLo/edit?usp=drive_link)
 - [Pirámide de proyectos](https://docs.google.com/presentation/d/10Jn11gydm4Tki0NtK7CtdMdnfLBD7JvoJC2c14kP_yY/edit?usp=sharing)
 - [Ejemplo de un proyecto priorizado](https://drive.google.com/file/d/1uruvqHVSwX6bgxz99U9JTQf62TpZKQtk/view?usp=drive_link)
 
