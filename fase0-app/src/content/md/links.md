@@ -16,6 +16,7 @@
 - [Estimación preliminar](https://liverpool-mx.monday.com/misc/vibe/full-page-app/object/v/?object-id=18430707604&app-feature-id=124072348&app-params=)
 - [Capacidades de negocio (Monday)](https://liverpool-mx.monday.com/misc/vibe/full-page-app/object/v/?object-id=18430707604&app-feature-id=124072348&app-params=)
 - [Diseño (Monday)](https://liverpool-mx.monday.com/misc/vibe/full-page-app/object/v/?object-id=18430707604&app-feature-id=124072348&app-params=)
+- [Canvas](https://docs.google.com/spreadsheets/d/1cjR3p1N2_FlMrDIo-dvnMYgKE8SL6tQq/edit?usp=drive_link&ouid=103523085352762676391&rtpof=true&sd=true)
 
 ## Material de apoyo
 
@@ -26,7 +27,6 @@
 
 ## Políticas y procesos
 
-- [Pol_Gestión de Portafolio TI_Publicado](https://docs.google.com/document/d/1zo4G-HfPSRwkUvK-Oao_EtxBv0DcIFnlG77MPF5YPY0/edit?tab=t.0)
 - [Pol_Gestión de Portafolio TI_Publicado](https://drive.google.com/file/d/1LztqbNH4BCd0FreNL4m2UjnKei5OsVwu/view?usp=drive_link)
 - [POL_ Gestión de arquitecturas en portafolio_publicada](https://drive.google.com/file/d/1Jhq4NPzH94yFREhMOM5FX9emmd1f4h9v/view?usp=sharing)
 - [Política de Inversiones de Capital y Gestión Presupuestal (Liverpool / CONOCE)](https://www.appsheet.com/Account/Login?appName=CONOCE&FullScope=False&provider=google&returnUrl=https%3A%2F%2Fwww.appsheet.com%2Fstart%2F4b3d3832-db6f-4cc2-a44d-29bf17fa5dd9#appName=CONOCE-1308210&group=%5B%5D&page=detail&row=7d8e998e&sort=%5B%7B%22Column%22%3A%22Related+tbl_favoritos%22%2C%22Order%22%3A%22Descending%22%7D%5D&table=Pol%C3%ADticas&view=Pol%C3%ADticas_Detail)
