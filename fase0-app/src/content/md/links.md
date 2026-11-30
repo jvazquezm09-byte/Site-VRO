@@ -16,8 +16,8 @@
 - [Estimación preliminar](https://liverpool-mx.monday.com/misc/vibe/full-page-app/object/v/?object-id=18430707604&app-feature-id=124072348&app-params=)
 - [Capacidades de negocio (Monday)](https://liverpool-mx.monday.com/misc/vibe/full-page-app/object/v/?object-id=18430707604&app-feature-id=124072348&app-params=)
 - [Diseño (Monday)](https://liverpool-mx.monday.com/misc/vibe/full-page-app/object/v/?object-id=18430707604&app-feature-id=124072348&app-params=)
-- [Canvas](https://docs.google.com/spreadsheets/d/1cjR3p1N2_FlMrDIo-dvnMYgKE8SL6tQq/edit?usp=drive_link&ouid=103523085352762676391&rtpof=true&sd=true)
-- [Charter](https://docs.google.com/spreadsheets/d/1IlJXSub-UhIsmgYZX-6q8NevtzEz5Fb4wKTGQ2emaGk/edit?gid=341782513#gid=341782513)
+- [Formato de Canvas](https://docs.google.com/spreadsheets/d/1cjR3p1N2_FlMrDIo-dvnMYgKE8SL6tQq/edit?usp=drive_link&ouid=103523085352762676391&rtpof=true&sd=true)
+- [Formato de Charter](https://docs.google.com/spreadsheets/d/1IlJXSub-UhIsmgYZX-6q8NevtzEz5Fb4wKTGQ2emaGk/edit?gid=341782513#gid=341782513)
 
 ## Material de apoyo
 
