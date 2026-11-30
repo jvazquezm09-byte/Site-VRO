@@ -70,8 +70,10 @@ cuando: Se ejecuta al cierre de la Fase 0 (Autorización). Se detona una vez con
 ## Políticas
 
 - Política de Inversiones de Capital y Gestión Presupuestal (Liverpool / CONOCE)
+- Pol_Gestión de Portafolio TI_Publicado
 
 ## Templates
+- Formato de Charter
 
 ## Pro-tips
 
