@@ -72,7 +72,7 @@ cuando: Se ejecuta una vez que se cuenta con el Project Charter firmado, al conc
 
 #### Elaboración y Alineación del Kick Off
 
-- El PM estructura la presentación oficial de Kick Off incorporando: Proyecto (Objetivo, Contexto y Justificación, Alcance), OKRs y KPIs, Road Map, Estructura de gobernanza, Plan de comunicación, Recursos, Riesgos y Mitigación (Captura en monday) y Próximos Pasos.
+- El PM estructura la presentación oficial de la Presentación Kick Off incorporando: Proyecto (Objetivo, Contexto y Justificación, Alcance), OKRs y KPIs, Road Map, Estructura de gobernanza, Plan de comunicación, Recursos, Riesgos y Mitigación (Captura en monday) y Próximos Pasos.
 - Pre-alineación entre PM, Director de proyecto, LF, LT y BP/BA para validar mensajes clave y expectativas antes de la sesión abierta.
 
 **RACI:** R: PM · A: DP · C: SE, LF, LT, BP/BA · I: PfM
