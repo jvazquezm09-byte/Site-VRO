@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "fase0-app/src/App.jsx": {
-    "mtime": 1796232356.5342877,
-    "seen": 1796232403.306633,
-    "ast_hash": "dd550291140a79c295279ca6688a7ae0",
+    "mtime": 1796232734.8066952,
+    "seen": 1796232736.381472,
+    "ast_hash": "5634bfc13670d4096d491c4471c4168d",
     "semantic_hash": ""
   },
   "fase0-app/src/data/index.js": {
@@ -321,6 +321,12 @@
     "mtime": 1796232353.552292,
     "seen": 1796232403.306633,
     "ast_hash": "732bbf67205d5b300522bda26128c2e8",
+    "semantic_hash": ""
+  },
+  "fase0-app/src/components/AccesoAnalitica.jsx": {
+    "mtime": 1796232734.7162294,
+    "seen": 1796232736.381473,
+    "ast_hash": "ce8dbe738e4aacf44a18bb67eac6022b",
     "semantic_hash": ""
   }
 }

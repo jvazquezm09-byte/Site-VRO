@@ -9,7 +9,7 @@ import JugadaChips from './components/JugadaChips.jsx';
 import JugadaCard from './components/JugadaCard.jsx';
 import Plantillas from './components/Plantillas.jsx';
 import Glosario from './components/Glosario.jsx';
-import Analitica from './components/Analitica.jsx';
+import AccesoAnalitica from './components/AccesoAnalitica.jsx';
 import Footer from './components/Footer.jsx';
 
 // Ruta por hash: "#/playbook", "#/plantillas" y "#/analitica" son páginas; cualquier otra cosa es el inicio.
@@ -53,7 +53,7 @@ export default function App() {
       <>
         <Navbar active="analitica" />
         <main className="container">
-          <Analitica />
+          <AccesoAnalitica />
         </main>
         <Footer />
       </>

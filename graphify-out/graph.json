@@ -545,6 +545,18 @@
       "source_location": "L16"
     },
     {
+      "id": "fase0_app_src_components_accesoanalitica_accesoanalitica",
+      "label": "AccesoAnalitica()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "accesoanalitica()",
+      "source_file": "fase0-app/src/components/AccesoAnalitica.jsx",
+      "source_location": "L7"
+    },
+    {
       "id": "fase0_app_src_components_analitica_analitica",
       "label": "Analitica()",
       "_callable": true,
@@ -2627,6 +2639,17 @@
       "source_location": "L1"
     },
     {
+      "id": "fase0_app_src_components_accesoanalitica",
+      "label": "AccesoAnalitica.jsx",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "accesoanalitica.jsx",
+      "source_file": "fase0-app/src/components/AccesoAnalitica.jsx",
+      "source_location": "L1"
+    },
+    {
       "id": "fase0_app_src_components_analitica",
       "label": "Analitica.jsx",
       "_origin": "ast",
@@ -3993,7 +4016,7 @@
     },
     {
       "source": "fase0_app_src_app",
-      "target": "fase0_app_src_components_analitica_analitica",
+      "target": "fase0_app_src_components_accesoanalitica_accesoanalitica",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -4121,6 +4144,18 @@
       "context": "import",
       "source_file": "fase0-app/src/App.jsx",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_accesoanalitica",
+      "target": "fase0_app_src_components_analitica_analitica",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "fase0-app/src/components/AccesoAnalitica.jsx",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -4377,7 +4412,7 @@
     },
     {
       "source": "fase0_app_src_app",
-      "target": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_accesoanalitica",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -4493,6 +4528,30 @@
       "context": "import",
       "source_file": "fase0-app/src/App.jsx",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_accesoanalitica",
+      "target": "ref_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "fase0-app/src/components/AccesoAnalitica.jsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_accesoanalitica",
+      "target": "fase0_app_src_components_analitica",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "fase0-app/src/components/AccesoAnalitica.jsx",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -5378,6 +5437,17 @@
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/App.jsx",
       "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_accesoanalitica",
+      "target": "fase0_app_src_components_accesoanalitica_accesoanalitica",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/AccesoAnalitica.jsx",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -7473,5 +7543,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "2c895aa36f612469d2eceaa89786435625e3f2a1"
+  "built_at_commit": "5abaab50950635aeaf22b29ce93f069692f8a1a8"
 }

@@ -182,7 +182,7 @@
       "file_type": "code",
       "norm_label": "quienparticipa()",
       "source_file": "fase0-app/src/components/QuienParticipa.jsx",
-      "source_location": "L12"
+      "source_location": "L13"
     },
     {
       "id": "fase0_app_src_components_recursospanel_recursospanel",
@@ -530,7 +530,7 @@
       "file_type": "code",
       "norm_label": "app()",
       "source_file": "fase0-app/src/App.jsx",
-      "source_location": "L17"
+      "source_location": "L18"
     },
     {
       "id": "fase0_app_src_app_rutaactual",
@@ -542,7 +542,19 @@
       "file_type": "code",
       "norm_label": "rutaactual()",
       "source_file": "fase0-app/src/App.jsx",
-      "source_location": "L15"
+      "source_location": "L16"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_analitica",
+      "label": "Analitica()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "analitica()",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L40"
     },
     {
       "id": "fase0_app_src_components_bigpicture_bigpicture",
@@ -650,7 +662,7 @@
       "file_type": "code",
       "norm_label": "navbar()",
       "source_file": "fase0-app/src/components/Navbar.jsx",
-      "source_location": "L7"
+      "source_location": "L8"
     },
     {
       "id": "fase0_app_src_hooks_useselectedjugada_useselectedjugada",
@@ -1514,7 +1526,7 @@
       "node_kind": "heading",
       "norm_label": "pro-tips",
       "source_file": "fase0-app/src/content/md/jugadas/06-5-autorizacion-formal.md",
-      "source_location": "L76"
+      "source_location": "L78"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_06_5_autorizacion_formal_raci",
@@ -1550,7 +1562,7 @@
       "node_kind": "heading",
       "norm_label": "templates",
       "source_file": "fase0-app/src/content/md/jugadas/06-5-autorizacion-formal.md",
-      "source_location": "L74"
+      "source_location": "L75"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_06_5_autorizacion_formal_trampas",
@@ -1562,7 +1574,7 @@
       "node_kind": "heading",
       "norm_label": "trampas",
       "source_file": "fase0-app/src/content/md/jugadas/06-5-autorizacion-formal.md",
-      "source_location": "L80"
+      "source_location": "L82"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_06_5_autorizacion_formal_validaci\u00f3n_financiera_y_presupuestal",
@@ -1611,6 +1623,18 @@
       "source_location": "L12"
     },
     {
+      "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_captura_de_la_necesidad",
+      "label": "Captura de la necesidad",
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "1.1 Idea Formalizada",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "captura de la necesidad",
+      "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
+      "source_location": "L50"
+    },
+    {
       "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_criterios_de_salida",
       "label": "Criterios de salida",
       "_origin": "ast",
@@ -1647,18 +1671,6 @@
       "source_location": "L37"
     },
     {
-      "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_enviar_solicitud",
-      "label": "Enviar solicitud",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "1.1 Idea Formalizada",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "enviar solicitud",
-      "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L57"
-    },
-    {
       "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_escenarios",
       "label": "Escenarios",
       "_origin": "ast",
@@ -1692,7 +1704,7 @@
       "node_kind": "heading",
       "norm_label": "politicas",
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L63"
+      "source_location": "L64"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_pro_tips",
@@ -1704,7 +1716,7 @@
       "node_kind": "heading",
       "norm_label": "pro-tips",
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L73"
+      "source_location": "L75"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_raci",
@@ -1719,16 +1731,16 @@
       "source_location": "L26"
     },
     {
-      "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_registro_de_la_necesidad",
-      "label": "Registro de la necesidad",
+      "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_registro_de_la_solicitud",
+      "label": "Registro de la solicitud",
       "_origin": "ast",
       "community": 14,
       "community_name": "1.1 Idea Formalizada",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "registro de la necesidad",
+      "norm_label": "registro de la solicitud",
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L50"
+      "source_location": "L58"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_sin_t\u00edtulo",
@@ -1752,7 +1764,7 @@
       "node_kind": "heading",
       "norm_label": "templates",
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L69"
+      "source_location": "L70"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_trampas",
@@ -1764,7 +1776,7 @@
       "node_kind": "heading",
       "norm_label": "trampas",
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L77"
+      "source_location": "L79"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_02_1_2_idea_priorizada",
@@ -1882,7 +1894,7 @@
       "node_kind": "heading",
       "norm_label": "politicas",
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L64"
+      "source_location": "L65"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_02_1_2_idea_priorizada_priorizaci\u00f3n_outcome",
@@ -1894,7 +1906,7 @@
       "node_kind": "heading",
       "norm_label": "priorizacion (outcome)",
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L57"
+      "source_location": "L58"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_02_1_2_idea_priorizada_pro_tips",
@@ -1906,7 +1918,7 @@
       "node_kind": "heading",
       "norm_label": "pro-tips",
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L74"
+      "source_location": "L75"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_02_1_2_idea_priorizada_raci",
@@ -1942,7 +1954,7 @@
       "node_kind": "heading",
       "norm_label": "templates",
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L69"
+      "source_location": "L70"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_02_1_2_idea_priorizada_trampas",
@@ -1954,7 +1966,7 @@
       "node_kind": "heading",
       "norm_label": "trampas",
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L79"
+      "source_location": "L80"
     },
     {
       "id": "fase0_app_src_content_md_jugadas_04_3_capacidades_de_negocio",
@@ -2168,7 +2180,7 @@
       "node_kind": "heading",
       "norm_label": "etiquetas raci",
       "source_file": "fase0-app/src/content/md/glosario.md",
-      "source_location": "L31"
+      "source_location": "L32"
     },
     {
       "id": "fase0_app_src_content_md_glosario_glosario",
@@ -2252,7 +2264,7 @@
       "node_kind": "heading",
       "norm_label": "material de apoyo",
       "source_file": "fase0-app/src/content/md/links.md",
-      "source_location": "L20"
+      "source_location": "L22"
     },
     {
       "id": "fase0_app_src_content_md_links_plantillas_oficiales_de_autor",
@@ -2276,7 +2288,7 @@
       "node_kind": "heading",
       "norm_label": "politicas y procesos",
       "source_file": "fase0-app/src/content/md/links.md",
-      "source_location": "L27"
+      "source_location": "L29"
     },
     {
       "id": "fase0_app_src_content_md_links_templates_operativos",
@@ -2613,6 +2625,83 @@
       "norm_label": "app.jsx",
       "source_file": "fase0-app/src/App.jsx",
       "source_location": "L1"
+    },
+    {
+      "id": "fase0_app_src_components_analitica",
+      "label": "Analitica.jsx",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "analitica.jsx",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_colaboradores",
+      "label": "colaboradores",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "colaboradores",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_kpis",
+      "label": "kpis",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "kpis",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L3"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_periodos",
+      "label": "periodos",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "periodos",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L38"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_puntosciegos",
+      "label": "puntosCiegos",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "puntosciegos",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_sinhallazgo",
+      "label": "sinHallazgo",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "sinhallazgo",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L18"
+    },
+    {
+      "id": "fase0_app_src_components_analitica_top5",
+      "label": "top5",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "top5",
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L24"
     },
     {
       "id": "fase0_app_src_components_bigpicture",
@@ -3647,7 +3736,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "fase0-app/src/App.jsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -3707,7 +3796,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "fase0-app/src/components/QuienParticipa.jsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -3904,7 +3993,7 @@
     },
     {
       "source": "fase0_app_src_app",
-      "target": "fase0_app_src_components_footer_footer",
+      "target": "fase0_app_src_components_analitica_analitica",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3912,6 +4001,18 @@
       "context": "import",
       "source_file": "fase0-app/src/App.jsx",
       "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_app",
+      "target": "fase0_app_src_components_footer_footer",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "fase0-app/src/App.jsx",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -4276,7 +4377,7 @@
     },
     {
       "source": "fase0_app_src_app",
-      "target": "fase0_app_src_components_footer",
+      "target": "fase0_app_src_components_analitica",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -4284,6 +4385,18 @@
       "context": "import",
       "source_file": "fase0-app/src/App.jsx",
       "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_app",
+      "target": "fase0_app_src_components_footer",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "fase0-app/src/App.jsx",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -5253,7 +5366,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/App.jsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -5264,7 +5377,84 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/App.jsx",
-      "source_location": "L17",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_colaboradores",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_sinhallazgo",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_top5",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_kpis",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_puntosciegos",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_periodos",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "fase0_app_src_components_analitica",
+      "target": "fase0_app_src_components_analitica_analitica",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "fase0-app/src/components/Analitica.jsx",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -5484,7 +5674,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/components/Navbar.jsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -5506,7 +5696,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/components/QuienParticipa.jsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -5649,7 +5839,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/glosario.md",
-      "source_location": "L31",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -5715,7 +5905,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L63",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -5726,7 +5916,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L69",
+      "source_location": "L70",
       "weight": 1.0
     },
     {
@@ -5737,7 +5927,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L73",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -5748,7 +5938,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L77",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -5786,7 +5976,7 @@
     },
     {
       "source": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_sin_t\u00edtulo",
-      "target": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_registro_de_la_necesidad",
+      "target": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_captura_de_la_necesidad",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -5797,13 +5987,13 @@
     },
     {
       "source": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_sin_t\u00edtulo",
-      "target": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_enviar_solicitud",
+      "target": "fase0_app_src_content_md_jugadas_01_1_1_idea_formalizada_registro_de_la_solicitud",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/01-1.1-idea-formalizada.md",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -5869,7 +6059,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L64",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -5880,7 +6070,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L69",
+      "source_location": "L70",
       "weight": 1.0
     },
     {
@@ -5891,7 +6081,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -5902,7 +6092,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L79",
+      "source_location": "L80",
       "weight": 1.0
     },
     {
@@ -5957,7 +6147,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/02-1.2-idea-priorizada.md",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -6650,7 +6840,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/06-5-autorizacion-formal.md",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -6661,7 +6851,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/06-5-autorizacion-formal.md",
-      "source_location": "L76",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -6672,7 +6862,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/jugadas/06-5-autorizacion-formal.md",
-      "source_location": "L80",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -6947,7 +7137,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/links.md",
-      "source_location": "L20",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -6958,7 +7148,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "fase0-app/src/content/md/links.md",
-      "source_location": "L27",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -7278,10 +7468,10 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "fase0-app/src/App.jsx",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "f98518d757a8e750c2bcef56b9b215d83c796e6f"
+  "built_at_commit": "2c895aa36f612469d2eceaa89786435625e3f2a1"
 }

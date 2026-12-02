@@ -1,16 +1,16 @@
 # Graph Report - Site-VRO  (2026-12-02)
 
 ## Corpus Check
-- 52 files · ~39,383 words
+- 53 files · ~39,501 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 289 nodes · 355 edges · 20 communities (17 shown, 2 thin omitted)
+- 291 nodes · 359 edges · 20 communities (17 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2c895aa3`
+- Built from commit: `5abaab50`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,7 +36,7 @@
 - Enlaces
 
 ## God Nodes (most connected - your core abstractions)
-1. `react` - 10 edges
+1. `react` - 11 edges
 2. `fail()` - 9 edges
 3. `1.1 Idea Formalizada` - 9 edges
 4. `1.2 Idea Priorizada` - 9 edges
@@ -86,7 +86,7 @@ Nodes (3): Antes de publicar, Contenido del sitio, Cómo escribir una ficha
 
 ### Community 7 - "App.jsx"
 Cohesion: 0.08
-Nodes (26): App(), rutaActual(), Analitica(), colaboradores, kpis, periodos, puntosCiegos, sinHallazgo (+18 more)
+Nodes (27): App(), rutaActual(), AccesoAnalitica(), Analitica(), colaboradores, kpis, periodos, puntosCiegos (+19 more)
 
 ### Community 8 - "4 Construir el Diseño de Solución"
 Cohesion: 0.09
@@ -141,7 +141,7 @@ Nodes (5): Enlaces, Material de apoyo, Plantillas oficiales de autor, Políticas
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `App.jsx` to `package.json`, `JugadaCard.jsx`, `StepsExplorer.jsx`?**
-  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
 - **What connects `name`, `private`, `version` to the rest of the system?**
   _151 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
@@ -151,6 +151,6 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `check-content.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `App.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.07948717948717948 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07665505226480836 - nodes in this community are weakly interconnected._
 - **Should `4 Construir el Diseño de Solución` be split into smaller, more focused modules?**
   _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
