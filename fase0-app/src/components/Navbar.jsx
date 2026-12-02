@@ -2,6 +2,7 @@ const links = [
   { id: 'home', label: 'Home', href: '#' },
   { id: 'playbook', label: 'Playbook', href: '#/playbook' },
   { id: 'plantillas', label: 'Plantillas', href: '#/plantillas' },
+  { id: 'analitica', label: 'Analítica', href: '#/analitica' },
 ];
 
 export default function Navbar({ active = 'home' }) {

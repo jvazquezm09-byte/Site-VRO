@@ -1,16 +1,16 @@
-# Graph Report - Site-VRO  (2026-11-24)
+# Graph Report - Site-VRO  (2026-12-02)
 
 ## Corpus Check
-- 51 files · ~37,517 words
+- 52 files · ~39,383 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 281 nodes · 346 edges · 20 communities (17 shown, 2 thin omitted)
+- 289 nodes · 355 edges · 20 communities (17 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f98518d7`
+- Built from commit: `2c895aa3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -85,8 +85,8 @@ Cohesion: 0.50
 Nodes (3): Antes de publicar, Contenido del sitio, Cómo escribir una ficha
 
 ### Community 7 - "App.jsx"
-Cohesion: 0.11
-Nodes (19): App(), rutaActual(), BigPicture(), posiciones, EtapaTabs(), Footer(), Glosario(), normalizar() (+11 more)
+Cohesion: 0.08
+Nodes (26): App(), rutaActual(), Analitica(), colaboradores, kpis, periodos, puntosCiegos, sinHallazgo (+18 more)
 
 ### Community 8 - "4 Construir el Diseño de Solución"
 Cohesion: 0.09
@@ -114,7 +114,7 @@ Nodes (15): 5 Autorización Formal, Apertura del elemento PEP y entrega a ejecuc
 
 ### Community 14 - "1.1 Idea Formalizada"
 Cohesion: 0.13
-Nodes (14): 1.1 Idea Formalizada, Criterios de salida, Entendimiento de la necesidad, Entregables, Enviar solicitud, Escenarios, Jugadores, Políticas (+6 more)
+Nodes (14): 1.1 Idea Formalizada, Captura de la necesidad, Criterios de salida, Entendimiento de la necesidad, Entregables, Escenarios, Jugadores, Políticas (+6 more)
 
 ### Community 15 - "1.2 Idea Priorizada"
 Cohesion: 0.13
@@ -133,17 +133,17 @@ Cohesion: 0.33
 Nodes (5): Enlaces, Material de apoyo, Plantillas oficiales de autor, Políticas y procesos, Templates operativos
 
 ## Knowledge Gaps
-- **145 isolated node(s):** `name`, `private`, `version`, `type`, `content` (+140 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 163 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **151 isolated node(s):** `name`, `private`, `version`, `type`, `content` (+146 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 169 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `App.jsx` to `package.json`, `JugadaCard.jsx`, `StepsExplorer.jsx`?**
-  _High betweenness centrality (0.042) - this node is a cross-community bridge._
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
 - **What connects `name`, `private`, `version` to the rest of the system?**
-  _145 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _151 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Should `script.js` be split into smaller, more focused modules?**
@@ -151,6 +151,6 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `check-content.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Should `App.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10685483870967742 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07948717948717948 - nodes in this community are weakly interconnected._
 - **Should `4 Construir el Diseño de Solución` be split into smaller, more focused modules?**
   _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._

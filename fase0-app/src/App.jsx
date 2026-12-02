@@ -9,9 +9,10 @@ import JugadaChips from './components/JugadaChips.jsx';
 import JugadaCard from './components/JugadaCard.jsx';
 import Plantillas from './components/Plantillas.jsx';
 import Glosario from './components/Glosario.jsx';
+import Analitica from './components/Analitica.jsx';
 import Footer from './components/Footer.jsx';
 
-// Ruta por hash: "#/playbook" y "#/plantillas" son páginas; cualquier otra cosa es el inicio.
+// Ruta por hash: "#/playbook", "#/plantillas" y "#/analitica" son páginas; cualquier otra cosa es el inicio.
 const rutaActual = () => (location.hash.startsWith('#/') ? location.hash.slice(2) : '');
 
 export default function App() {
@@ -41,6 +42,18 @@ export default function App() {
         <Navbar active="plantillas" />
         <main className="container">
           <Glosario />
+        </main>
+        <Footer />
+      </>
+    );
+  }
+
+  if (ruta === 'analitica') {
+    return (
+      <>
+        <Navbar active="analitica" />
+        <main className="container">
+          <Analitica />
         </main>
         <Footer />
       </>
