@@ -27,12 +27,12 @@
       {
         "sigla": "BP/BA",
         "rol": "Business Partner / Business Analyst",
-        "responsabilidad": "Actúa como acelerador; traduce la necesidad del negocio en un contexto estructurado."
+        "responsabilidad": "Actúa como acelerador; traduce la necesidad del negocio en un contexto estructurado. Acompaña al lider funcional en el registro de la iniciativa."
       },
       {
         "sigla": "PfM",
         "rol": "Portafolio Manager",
-        "responsabilidad": "Acompaña al líder funcional en el registro de la iniciativa, actuando como un facilitador estratégico para estructurar la necesidad de negocio."
+        "responsabilidad": "Actúa como un facilitador estratégico para estructurar la necesidad de negocio."
       },
       {
         "sigla": "SE",
@@ -67,9 +67,10 @@
             }
           },
           {
-            "titulo": "Registro de la necesidad",
+            "titulo": "Captura de la necesidad",
             "detalle": [
-              "El Líder Funcional captura la iniciativa en el módulo \"Registro\".",
+              "El Líder Funcional captura la iniciativa en el nuevo Formato de Canvas o en el módulo \"Registro\" de monday.",
+              "El Líder Funcional captura la iniciativa en el nuevo Formato de Canvas y, en conjunto con el equipo de Realización de Valor (pertenece a la Oficina de Proyectos), revisa su estructura, contenido y, especialmente, los OKR asociados para asegurar que generen valor al negocio.",
               "Ver: 7. Manual de construcción de OKR's · RDV."
             ],
             "raci": {
@@ -80,7 +81,7 @@
                 "LF"
               ],
               "C": [
-                "PfM",
+                "RV",
                 "BP/BA"
               ],
               "I": [
@@ -89,22 +90,24 @@
             }
           },
           {
-            "titulo": "Enviar solicitud",
+            "titulo": "Registro de la solicitud",
             "detalle": [
-              "El Líder Funcional, al completar el registro, envía la solicitud a revisión en Monday."
+              "El Business Partner (BP) apoya en el alta de la iniciativa dentro del módulo \"Registro de iniciativas\" en Monday. Al finalizar la carga, el Líder Funcional confirma que la información esté correcta para que el BP la envíe a revisión. "
             ],
             "raci": {
               "R": [
                 "LF"
               ],
               "A": [
-                "LF"
-              ],
-              "C": [
+                "LF",
                 "BP/BA"
               ],
+              "C": [
+                "-"
+              ],
               "I": [
-                "SE"
+                "SE",
+                "PfM"
               ]
             }
           }
@@ -119,10 +122,11 @@
     "politicas": [
       "Pol_Gestión de Portafolio TI_Publicado",
       "Proceso Fase 0",
-      "7. Manual de construcción de OKR's · RDV"
+      "Manual de construcción de OKR's · RDV"
     ],
     "templates": [
-      "Gestión de la iniciativa (Monday)"
+      "Gestión de la iniciativa (Monday)",
+      "Canvas"
     ],
     "proTips": [
       "Agilidad en el Canvas: No busques el nivel de detalle de un \"Caso de Negocio\" completo en esta etapa. El objetivo del Canvas es dar claridad suficiente para decidir si la idea merece ser priorizada, no resolver cómo se va a ejecutar."
@@ -195,6 +199,7 @@
             "detalle": [
               "Seleccionar si la iniciativa impacta a un objetivo del Mapa Estratégico y a cuáles objetivos cree impactar (con base en el alcance, objetivos y capacidades definidas en el Canvas).",
               "Con base en las capacidades definidas, ¿se visualiza impacto tecnológico? De ser así, identifica BP, arquitectos por dominio y coordinadores de SE (presupuesto).",
+              "Selecciona el programa para el cual se está registrando la iniciativa así como el Program Management asignado.",
               "Confirmar la alineación estratégica con el negocio; con base en la necesidad expuesta, presenta la idea para evaluar incluirla en la pirámide.",
               "Predefine el tipo de metodología a utilizar en el desarrollo del proyecto."
             ],
@@ -1029,8 +1034,8 @@
           {
             "titulo": "Firma del Project Charter",
             "detalle": [
-              "Formalizan su compromiso mediante firma digital / física del Charter, aceptando las metas de entrega y los beneficios comprometidos.",
-              "El Líder Funcional sube a Monday el Charter firmado, el VoBo de dirección general y el caso de negocio dentro de \"Documentos de la autorización\" y los envía."
+              "Formalizan su compromiso mediante firma digital / física del Formato de Charter, aceptando las metas de entrega y los beneficios comprometidos.",
+              "El Líder Funcional sube a Monday el Formato de Charter firmado, el VoBo de dirección general y el caso de negocio dentro de \"Documentos de la autorización\" y los envía."
             ],
             "raci": {
               "R": [
@@ -1083,9 +1088,12 @@
       }
     ],
     "politicas": [
-      "Política de Inversiones de Capital y Gestión Presupuestal (Liverpool / CONOCE)"
+      "Política de Inversiones de Capital y Gestión Presupuestal (Liverpool / CONOCE)",
+      "Pol_Gestión de Portafolio TI_Publicado"
     ],
-    "templates": [],
+    "templates": [
+      "Formato de Charter"
+    ],
     "proTips": [
       "Pre-aprobación financiera: Realiza una revisión en SAP con el número del PEP para asegurar que el monto sea el que firmaron el Sponsor y los directivos que aprobaron el proyecto."
     ],
@@ -1254,7 +1262,7 @@
           {
             "titulo": "Elaboración y Alineación del Kick Off",
             "detalle": [
-              "El PM estructura la presentación oficial de Kick Off incorporando: Proyecto (Objetivo, Contexto y Justificación, Alcance), OKRs y KPIs, Road Map, Estructura de gobernanza, Plan de comunicación, Recursos, Riesgos y Mitigación (Captura en monday) y Próximos Pasos.",
+              "El PM estructura la presentación oficial de la Presentación Kick Off incorporando: Proyecto (Objetivo, Contexto y Justificación, Alcance), OKRs y KPIs, Road Map, Estructura de gobernanza, Plan de comunicación, Recursos, Riesgos y Mitigación (Captura en monday) y Próximos Pasos.",
               "Pre-alineación entre PM, Director de proyecto, LF, LT y BP/BA para validar mensajes clave y expectativas antes de la sesión abierta."
             ],
             "raci": {
