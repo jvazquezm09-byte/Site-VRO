@@ -27,6 +27,7 @@
 - **SN**: Socios de Negocio
 - **BRM**: Business Relationship Manager
 - **EqC**: Equipo Core
+- **RV**: RV (nombre por confirmar)
 
 ## Etiquetas RACI
 

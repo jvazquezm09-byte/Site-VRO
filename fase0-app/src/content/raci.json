@@ -175,7 +175,8 @@
     "EP": "Especialista de Procesos",
     "SN": "Socios de Negocio",
     "BRM": "Business Relationship Manager",
-    "EqC": "Equipo Core"
+    "EqC": "Equipo Core",
+    "RV": "RV (nombre por confirmar)"
   },
   "etiquetas": {
     "R": "Responsible",
