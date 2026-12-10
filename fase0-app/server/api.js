@@ -4,6 +4,20 @@ import { guardarEvento, normalizarEvento, resumenAnalitica } from './analitica.j
 
 const LIMITE_BODY = 4096;
 
+// Por HTTP en la red local el navegador no manda Sec-Fetch-Site; entonces se compara el Referer (o Origin) con el Host.
+// shortcut: solo frena navegadores de otros sitios, no a alguien que falsee cabeceras; usar HTTPS para algo más fuerte.
+function mismoOrigen(req) {
+  const fetchSite = req.headers['sec-fetch-site'];
+  if (fetchSite) return fetchSite === 'same-origin';
+  const origen = req.headers.origin ?? req.headers.referer;
+  if (!origen) return false;
+  try {
+    return new URL(origen).host === req.headers.host;
+  } catch {
+    return false;
+  }
+}
+
 // Token compartido en la variable ANALITICA_TOKEN. Sin variable, la analítica queda cerrada.
 function tokenValido(req) {
   const esperado = process.env.ANALITICA_TOKEN ?? '';
@@ -24,7 +38,7 @@ export async function manejarApi(req, res) {
   const url = new URL(req.url, 'http://localhost');
   if (!url.pathname.startsWith('/api/')) return false;
   // Solo acepta peticiones hechas por las páginas del propio sitio. Esto frena a otros sitios web y a curl; no protege contra alguien con acceso a la red que use las herramientas del navegador.
-  if (req.headers['sec-fetch-site'] !== 'same-origin') {
+  if (!mismoOrigen(req)) {
     json(res, 403, { error: 'origen no permitido' });
     return true;
   }
