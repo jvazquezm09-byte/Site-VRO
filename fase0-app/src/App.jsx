@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { jugadas, etapas } from './data';
 import { useSelectedJugada } from './hooks/useSelectedJugada.js';
+import { registrar } from './lib/eventos.js';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import BigPicture from './components/BigPicture.jsx';
@@ -29,6 +30,14 @@ export default function App() {
     window.addEventListener('hashchange', alCambiar);
     return () => window.removeEventListener('hashchange', alCambiar);
   }, []);
+
+  useEffect(() => {
+    registrar('page_view', { ruta: ruta || 'inicio' });
+  }, [ruta]);
+
+  useEffect(() => {
+    if (ruta === 'playbook') registrar('jugada_view', { jugada: selected.id });
+  }, [ruta, selected.id]);
 
   // Desde el inicio se elige una etapa y se abre la página del playbook en su primera jugada.
   const selectEtapa = (etapaId) => {

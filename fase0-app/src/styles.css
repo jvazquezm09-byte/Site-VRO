@@ -555,7 +555,7 @@ a.enlace .enlace-icon { font-size: 14px; vertical-align: middle; margin-left: 2p
 .an-lead { margin-top: 10px; color: var(--muted); font-size: 14px; max-width: 640px; }
 .an-head-acciones { display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
 .an-segmentado { display: inline-flex; gap: 4px; padding: 4px; border-radius: 14px; background: rgba(241, 179, 215, 0.35); flex-wrap: wrap; }
-.an-segmentado span { padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600; color: var(--plum); cursor: default; }
+.an-segmentado span { padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600; color: var(--plum); cursor: pointer; }
 .an-segmentado span.active { background: var(--plum); color: #fff; box-shadow: 0 6px 14px -6px rgba(128, 41, 115, 0.5); }
 .an-segmentado-tres span { font-size: 12px; text-align: center; }
 .an-btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border: 0; border-radius: 14px; background: var(--orange); color: #fff; font-weight: 700; font-size: 14px; cursor: pointer; box-shadow: 0 10px 20px -10px rgba(253, 111, 33, 0.7); }

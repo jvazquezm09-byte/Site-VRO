@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { recursos } from '../data';
+import { registrar } from '../lib/eventos.js';
 
 // Secciones del glosario, en el orden del diseño. La clave es el encabezado "## " de links.md.
 const secciones = [
@@ -20,6 +21,17 @@ export default function Glosario() {
   const visibles = recursos.filter(
     (r) => (filtro === 'todas' || r.categoria === filtro) && normalizar(r.titulo).includes(texto),
   );
+
+  // Cuenta una búsqueda cuando el usuario deja de escribir (800 ms) y guarda cuántos recursos encontró.
+  useEffect(() => {
+    const termino = busqueda.trim();
+    if (!termino) return undefined;
+    const id = setTimeout(() => {
+      const n = recursos.filter((r) => normalizar(r.titulo).includes(normalizar(termino))).length;
+      registrar('busqueda', { termino, resultados: n });
+    }, 800);
+    return () => clearTimeout(id);
+  }, [busqueda]);
   const hayFiltros = filtro !== 'todas' || texto !== '';
   const restablecer = () => {
     setFiltro('todas');
@@ -82,7 +94,7 @@ export default function Glosario() {
                   <article key={`${r.titulo}-${r.url}`} className="glos-card">
                     <span className="glos-badge">{s.etiqueta}</span>
                     <h4>{r.titulo}</h4>
-                    <a className="glos-btn" href={r.url} target="_blank" rel="noopener noreferrer">
+                    <a className="glos-btn" href={r.url} target="_blank" rel="noopener noreferrer" onClick={() => registrar('descarga', { nombre: r.titulo })}>
                       <span className="material-symbols-outlined">open_in_new</span> {r.url.includes('monday.com') ? 'Abrir en Monday.com' : 'Abrir enlace'}
                     </a>
                   </article>
